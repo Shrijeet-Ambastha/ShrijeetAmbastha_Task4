@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.image-section {
+    width: 25vw;
+    margin: 30vh auto;
+}
+
+.image-section img {
+    width: 100%;
+    display: block;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: linear-gradient(to right, orange, yellow, limegreen);
+    color: white;
+    font-size: 16px;
+}
